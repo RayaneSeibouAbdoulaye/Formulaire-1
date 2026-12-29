@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Sign Up</title>
+    </head>
+    <body>
+        <section class="gauche">
+            <div class="logo-banner">
+                <img src="images/odin-logo.png" alt="Logo Odin">
+                <span>ODIN</span>
+            </div>
+            <p class="credit">Photo by Halie West on Unsplash</p>
+        </section>
+        <section class="droite">
+            <div class="intro">
+                <p>
+                    This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.
+                    Sign up
+                    <em>now</em>
+                    to get started.
+                </p>
+                <p>
+                    You
+                    <em>know</em>
+                    you want to.
+                </p>
+            </div>
+            <div class="formulaire">
+                <h2>Let's do this!</h2>
+                <div class="champ">
+                    <label for="first-name">First Name</label>
+                    <input type="text" id="first-name" name="first-name">
+                </div>
+                <div class="champ">
+                    <label for="last-name">Last Name</label>
+                    <input type="text" id="last-name" name="last-name">
+                </div>
+                <div class="champ">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="champ">
+                    <label for="Phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="champ">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        required
+                        minlength="8"
+                    >
+                </div>
+                <div class="champ">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        required
+                        minlength="8"
+                    >
+                </div>
+            </div>
+            <div class="actions"></div>
+        </section>
+    </body>
+</html>

@@ -1,0 +1,94 @@
+@font-face {
+    font-family: Nord;
+    src: url("fonts/Norsebold.otf") format("opentype");
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    display: flex;
+}
+
+.gauche, .droite {
+    /* on verra le placement côte à côte après */
+}
+
+.gauche {
+    width: 40%;
+    height: 100vh;
+    background-image: url(images/fougere.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.droite {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.logo-banner {
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+    margin-top: 25vh;
+}
+
+.logo-banner img {
+    height: 80px;
+}
+
+.credit {
+    text-align: center;
+    color: white;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.logo-banner span {
+    color: white;
+    font-family: 'Nord', monospace;
+    font-size: 4rem;
+}
+
+.intro {
+    background-color: #f9fafb;
+    padding: 120px 50px 40px 50px;
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.formulaire {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px 50px;
+    background-color: white;
+}
+
+.formulaire h2 {
+    grid-column: 1 / -1;
+    margin: 0 0 10px 0;
+
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+}
+
+.champ label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
