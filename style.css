@@ -1,3 +1,45 @@
+/* Reset CSS de Josh Comeau */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
 @font-face {
     font-family: Nord;
     src: url("fonts/Norsebold.otf") format("opentype");
@@ -7,6 +49,7 @@
 body {
     margin: 0;
     display: flex;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .gauche, .droite {
@@ -22,6 +65,7 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    overflow: hidden;
 }
 
 .droite {
@@ -39,6 +83,8 @@ body {
     gap: 10px;
     padding: 20px 0;
     margin-top: 25vh;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .logo-banner img {
@@ -71,6 +117,8 @@ body {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     padding: 20px 50px;
+    padding-bottom: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     background-color: white;
 }
 
@@ -91,4 +139,53 @@ body {
     text-transform: uppercase;
     letter-spacing: 1px;
     margin-bottom: 6px;
+}
+
+.champ input {
+    padding: 8px 10px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.champ input:focus {
+
+    outline: none;
+    border: 1px solid #3b82f6;
+    box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+}
+
+.champ input:user-invalid {
+    border: 1px solid red;
+}
+
+.actions {
+    background-color: #f9fafb;
+    padding: 30px 50px;
+}
+
+.actions button {
+    background-color: #596D48;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.actions p {
+    margin-top: 20px;
+}
+
+.actions a {
+    color: #596D48;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.intro p {
+    margin-bottom: 16px;
 }
